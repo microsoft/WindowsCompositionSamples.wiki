@@ -6,6 +6,7 @@ If you are a Windows Insider targeting the FAST ring the follow are some good re
 [Latest Release Notes](./Insider-FAST)
 
 Our attempt is to keep the HEAD of our respository compatiable with the FAST ring + SDK when applicable.
+
 [Latest Repo Snapshot](https://github.com/Microsoft/WindowsUIDevLabs)
 
 # Insider SLOW
@@ -15,7 +16,7 @@ If you are a Windows Insider targeting the SLOW ring the follow are some good re
 
 [Repo Snapshot](.)
 
-# Last Know Good
+# Last Known Good
 The following outlines the lastest combination of Windows Insider Build and SDK for running the Sample Gallery.
 
 [Last Known Good](./Last-Known-Good)

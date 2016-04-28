@@ -9,7 +9,7 @@ This configuration outlines the most stable mix of Windows Insider Build and SDK
 | 14295   | 14295 | SLOW RING|
 
 ## Experimental
-This configuration outlines our testing of Windows Insider Build and SDK Version. This combination may contain more occurances of issues like visual glitches, API changes, expections, etc. 
+This configuration outlines our testing of Windows Insider Build and SDK Version. This combination may contain more occurances of issues like visual glitches, API changes, exceptions, etc. 
 
 | Windows Insider Build Version | Windows SDK Version | Notes |
 | ------- | ---- | ----- |
