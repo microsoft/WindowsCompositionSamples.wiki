@@ -16,5 +16,5 @@ This configuration outlines our testing of Windows Insider Build and SDK Version
 | 14332   | 14332 | FAST RING |
 
 If you encounter issues check if they are known issues per the release ring:
-- [FAST Release Notes](./Insider%20FAST.md)
-- [SLOW Release Notes](./Insider%20SLOW.md)
+- [FAST Release Notes](./Insider-FAST)
+- [SLOW Release Notes](./Insider-SLOW)

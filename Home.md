@@ -1,22 +1,23 @@
-Welcome to the composition wiki!  This space will be used to share information with developers using the GitHub samples.
+Welcome to the Windows UI Dev Labs wiki! This space will be used to share information with Windows Insiders with our API sets and Sample Gallery. 
 
 # Insider FAST
 If you are a Windows Insider targeting the FAST ring the follow are some good resources to start out with:
 
-[Latest Release Notes](./Insider%20FAST.md)
+[Latest Release Notes](./Insider-FAST)
 
+Our attempt is to keep the HEAD of our respository compatiable with the FAST ring + SDK when applicable.
 [Latest Repo Snapshot](https://github.com/Microsoft/WindowsUIDevLabs)
 
 # Insider SLOW
 If you are a Windows Insider targeting the SLOW ring the follow are some good resources to start out with:
 
-[Release Notes](./Insider%20SLOW.md)
+[Release Notes](./Insider-SLOW)
 
 [Repo Snapshot](.)
 
 # Last Know Good
 The following outlines the lastest combination of Windows Insider Build and SDK for running the Sample Gallery.
 
-[Last Known Good](./Last%20Known%20Good.md)
+[Last Known Good](./Last-Known-Good)
 
 
