@@ -142,7 +142,7 @@ The follow outlines API names that were renamed between 14295 and 14332.
 | 14295 | 14332 | Notes |
 | ------| ----- | ----- |
 | N/A | Target | New property added to CompsitionAnimation named Target. This property will be used as target to run animations, overridden by StartAnimation Parameter. ImplicitAnimationCollection and CompositionAnimationGroup will only use this target property. If not present then animation will not occur |
-| Direction | Direction property directs animation in a direction. Enum supports: Normal, Reverse, Alternate (Normal for first cycle and reverse the other), AlternateReverse (opposite of alternate) | |
+| N/A | Direction | Direction property directs animation in a direction. Enum supports: Normal, Reverse, Alternate (Normal for first cycle and reverse the other), AlternateReverse (opposite of alternate) | |
 
 ##### Visual Class
 | 14295 | 14332 | Notes |
