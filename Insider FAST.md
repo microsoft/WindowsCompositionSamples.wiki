@@ -18,6 +18,14 @@ INSIDER_FAST Update 14332 includes the latest API updates to the Composition API
 
 ## Known Issues
 
+### Running Sample Gallery with Debugging
+We've noticed on some machines that folks are hitting exceptions immediately after they F5 the Sample Gallery.
+
+Unforunately, the only workaround to unblock this issue is to run the Sample Gallery without Debugging.
+
+This is a known issue that will be addressed in a future flight. 
+
+### Disposing Composition Objects and XAML interop
 ExecutionEngineExpection (if you only have Managed Debugging)
 
 ![ExecutionEngineExpection](./images/expection.png)
@@ -25,6 +33,8 @@ ExecutionEngineExpection (if you only have Managed Debugging)
 This error is hit when calling `Dispose` on Composition resources that are associated with XAML handoff Visuals that are cleaned up by XAML. Common examples of encoutering this issue is when navigating to a sample in the Sample Gallery. Temporary workaround is to not call Dipose on Composition resources before XAML cleans them up.
 
 This is a known issue and will be addressed in a future flight.
+
+
 
 ## API Updates - 14295 to 14332
 The following outlines the API updates from Windows Insider Build + SDK 14295 and Windows Insider Build + SDK 14332
