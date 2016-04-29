@@ -14,7 +14,7 @@ If you are a Windows Insider targeting the SLOW ring the following are some good
 
 [Release Notes](./Insider-SLOW)
 
-[Repo Snapshot](.)
+[Repo Snapshot](https://github.com/Microsoft/WindowsUIDevLabs/releases/tag/SDK14295)
 
 # Last Known Good
 The following outlines the lastest combination of Windows Insider Build and SDK for running the Sample Gallery.
