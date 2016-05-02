@@ -21,9 +21,13 @@ INSIDER_FAST Update 14332 includes the latest API updates to the Composition API
 ### Running Sample Gallery with Debugging
 We've noticed on some machines that folks are hitting exceptions immediately after they F5 the Sample Gallery.
 
-There is a known work-around for this, please disable "Enable UI Debugging Tools for XAML" in debugging as shown here:
+There is a known work-around for this, please *disable* "Enable UI Debugging Tools for XAML" in debugging as shown here:
 
-![Disable UI Debugging](http://i.imgur.com/pizZNLp.jpg)
+*Tools* -> *Options* -> *Debugging*
+
+Uncheck "Enable UI Debugging Tools:
+
+![Disable UI Debugging Tools](images/disable.png)
 
 This is a known issue that will be addressed in a future flight. 
 
