@@ -1,3 +1,13 @@
+# 14342
+
+## Summary
+- No new feature additions or updates to Composition APIs
+- "[Running Sample Gallery With Debugging](https://github.com/Microsoft/WindowsUIDevLabs/wiki/Insider-FAST#running-sample-gallery-with-debugging)" issue has been fixed
+- See [Last Know Good](./Last-Known-Good) for latest recommended configuration
+
+## New Known Issues
+- Shadows bleeding outside the app window on 14342 and 14332 - there are a number of identified cases where the shadow of a visual are not being constrained to the size of the app window and bleeding over.
+
 # 14332
 
 ## Summary
