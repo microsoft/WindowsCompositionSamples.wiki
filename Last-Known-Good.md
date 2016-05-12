@@ -6,14 +6,15 @@ This configuration outlines the most stable mix of Windows Insider Build and SDK
 
 | Windows Insider Build Version | Windows SDK Version | Notes |
 | ------- | ---- | ----- |
-| 14295   | 14295 | SLOW RING|
+| 14295   | 14295 | SLOW RING |
+| 14332   | 14332 | FAST RING with [known issues](./Insider-FAST#known-issues) |  
 
 ## Experimental
 This configuration outlines our testing of Windows Insider Build and SDK Version. This combination may contain more occurances of issues like visual glitches, API changes, exceptions, etc. 
 
 | Windows Insider Build Version | Windows SDK Version | Notes |
 | ------- | ---- | ----- |
-| 14332   | 14332 | FAST RING |
+| 14342   | 14332 | FAST RING |
 
 If you encounter issues check if they are known issues per the release ring:
 - [FAST Release Notes](./Insider-FAST)
