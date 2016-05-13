@@ -4,6 +4,7 @@ The Sample Gallery and Samples Common is authored to conditionally compile sampl
 Currently they have been tested to run with the following versions:
 - 10586
 - 14295
+- 14332
 
 By default these Projects are targeted to the last major SDK release.
 
