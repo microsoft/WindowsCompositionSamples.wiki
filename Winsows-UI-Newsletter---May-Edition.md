@@ -114,15 +114,19 @@ The difference between a user who walks away and one who gives you 5 Stars can o
 [Session 3: What's New in Windows UI/UX for Universal Windows Platform (UWP) Apps](https://channel9.msdn.com/Events/Build/2016/B853)
 
 The Universal App Platform provides developers with a real opportunity to create meaningful, familiar and tailored Apps that run across a wide set of device families. Windows 10 will provide many new UI/UX features and improvements.
+
 [Session 4: Building Great Universal Windows Platform (UWP) Apps for Xbox](https://channel9.msdn.com/Events/Build/2016/B883)
 
 Learn how you can easily tailor a UWP app to be great on Xbox while continuing to delight your PC and phone users, all using the same source code.
+
 [Session 5: What’s New in Visual Studio for Universal Windows App Development](https://channel9.msdn.com/Events/Build/2016/B879)
 
 This session will demonstrate some of the latest and upcoming tools to build a UWP app running on Xbox, Edit-n-Continue in XAML, identifying performance and accessibility issues with new App Analysis tool, improvements in debugging, and getting ready for store submission.
+
 [Session 6: Design: Real World Design and Development to Accelerate Your Universal Windows App](https://channel9.msdn.com/events/Build/2016/B873)
 
 Come and learn how a quirky Microsoft designer (Lynnette Reed) and a somewhat eccentric Microsoft developer (Rob Cameron) collaborate to design and build a Universal Windows Platform (UWP) app. Lynnette will deconstruct premium design samples to reveal Microsoft design patterns and best practices…
+
 [Session 7: Adapt Your App for Xbox One and TV](https://channel9.msdn.com/events/Build/2016/T651-R1)
 
 We'll look at practical design considerations and best practices that developers should take into account when optimizing their app experience for the Xbox One platform. We'll demonstrate real-world design-driven code and real app examples that turn your app into a premium Xbox One experience.
