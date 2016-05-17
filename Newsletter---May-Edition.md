@@ -32,7 +32,7 @@ Effects are part of composition layer but work with UI Elements as well. You can
 
 ### Blur 
 
-![Blur](images/Blur.png)
+![Blur](images/blur.png)
 
 Keeping the right information in focus is very important. Blur lets you keep the right information in focus and blur out others. You can animate blurring of UI giving them a livelier feel. 
 
@@ -42,7 +42,7 @@ Keeping the right information in focus is very important. Blur lets you keep the
 Let shadows provide a real world depth experience to your app. Like in this case you can see a shadow of the dolphin on the floor making it more real. 
 
 ### Lighting 
-![Lighting](images/lighting.jpg)
+![Lighting](images/Lighting.jpg)
 
 Give more perspective to your controls and UI by shining a light source on them and providing a different effect for your application.
 
@@ -50,7 +50,7 @@ Give more perspective to your controls and UI by shining a light source on them 
 Animations are also part of Composition layer which helps you to animate objects on the screen. You can again animate UI elements using Interop from XAML to Composition. 
 
 ### Connected Animations 
-![Connected Animations](images/ConnectedAnimations.png)
+![Connected Animations](images/connectedanimations.png)
 
 Connected animations lets you smoothly transition focus by letting you animate visuals across seams and providing more cohesive experience. This also helps user be in context.
 
@@ -70,12 +70,12 @@ Controls and patterns are part of the XAML layer which help you with your app de
 ###Tailored UI for Xbox 
 With the Windows 10 Anniversary Preview, developers have access to a wide variety of new API’s and controls tailored for creating compelling Xbox apps. Check out [Designing for TV](https://msdn.microsoft.com/windows/uwp/input-and-devices/designing-for-tv) as a starting point for information on how to make your app awesome on Xbox.
 
-![Master](images/master.png)
+![Master](images/Master.png)
  
 ###Tree view Layouts
 New API’s for XAML [ListView](https://msdn.microsoft.com/library/windows/apps/windows.ui.xaml.controls.listview.aspx) enable creating tree-based list layouts, complete with support for drag-and-drop and beautiful default animations. You can see this in capability action in the new Edge Favorites pane! A sample for accomplishing this experience is available [here](https://github.com/Microsoft/Windows-universal-samples/tree/dev/Samples/XamlTreeView).
 
-![TreeView](images/tree.png)
+![TreeView](images/Tree.png)
 
 ###Animated GIF’s
 As of the Windows 10 Anniversary Preview, the XAML [Image](https://msdn.microsoft.com/library/windows/apps/windows.ui.xaml.controls.image) control supports playback of animated GIF images by default! To access this feature, just set the [Image.Source](https://msdn.microsoft.com/en-us/library/windows/apps/windows.ui.xaml.controls.image.source.aspx) property to an animated GIF image. You can also use new API’s of [BitmapImage](https://msdn.microsoft.com/library/windows/apps/br243235) like [BitmapImage.AutoPlay](https://msdn.microsoft.com/en-us/library/windows/apps/windows.ui.xaml.media.imaging.bitmapimage.autoplay) to control playback of an animated GIF.
@@ -83,7 +83,7 @@ As of the Windows 10 Anniversary Preview, the XAML [Image](https://msdn.microsof
 ###Windows Design and UI
 The new [Windows Design and UI](https://developer.microsoft.com/en-us/windows/design) is a one-stop shop for Windows design guidance and patterns. Access a wide variety of articles on UX best practices and how to implement awesome responsive designs using Windows UI and XAML.
 
-![Style](images/styleguide.png)
+![Style](images/StyleGuide.png)
 
 ## //Build 2016
 //Build 2016 was very exciting and we got a great opportunity to show new features that are getting shipped with Anniversary edition. We presented all the features that you see above and more in our 2 live talks. We also had a great presence at the Expert Booth and It was very good to meet developers in person and have a conversation. So THANK YOU for coming to build and making it a great experience for us. 
