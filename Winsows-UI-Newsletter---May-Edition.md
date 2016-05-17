@@ -161,7 +161,7 @@ In the this short talk Chris and Kelly will explore key concepts, code and demos
 In this introduction we will cover the basic considerations for making your applications accessible to the widest set of users, showing how you can work with the Windows UI Automation framework and respect user settings in a XAML application…
 
 ## Insider Flights 
-The flight currently available for insider fast is 14332 it includes the latest API updates to the Composition APIs seen at //BUILD (14295). These updates includes API changes, additions and removals. Details of these changes can be found below, but a few highlights:
+The flight currently available for insider fast is 14342 it includes the latest API updates to the Composition APIs seen at //BUILD (14295). These updates includes API changes, additions and removals. Details of these changes can be found below, but a few highlights:
 * Updates
     * Interaction Tracker functionality has moved to Windows.UI.Composition.Interactions - large number of naming changes to the APIs.
     * Naming change in Implicit Animations for ImplicitAnimationsMap to ImplicitAnimationsCollection
