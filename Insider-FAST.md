@@ -6,7 +6,7 @@
 - See [Last Know Good](./Last-Known-Good) for latest recommended configuration
 
 ## New Known Issues
-- Shadows bleeding outside the app window on 14342 and 14332 - there are a number of identified cases where the shadow of a visual are not being constrained to the size of the app window and bleeding over.
+- Shadows bleeding outside the app window on 14342 and 14332 - there are a number of identified cases where the shadow of a visual are not being constrained to the size of the app window or a defined clipped region and as a result are bleeding over.
 
 # 14332
 
