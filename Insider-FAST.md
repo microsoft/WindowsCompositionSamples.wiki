@@ -1,3 +1,15 @@
+# 14352
+
+## Summary
+- No new feature additions or updates to Compostion APIs
+- [Disposing Composition Objects and XAML Interop Issue](https://github.com/Microsoft/WindowsUIDevLabs/wiki/Insider-FAST#disposing-composition-objects-and-xaml-interop) has been fixed
+- Shadows Bleeding outside clipped region issue has been fixed
+- A number of fixes for situations where items not properly rendered when using SceneLightingEffects
+- A few behavior updates to Scene Lighting:
+ - Non Invertible transformsthat exist above the source light will disable light. (For example a [PlaneProjection](https://msdn.microsoft.com/library/windows/apps/br210192) set above your light will result in disabling the light)
+ - Composition Scene Lighting cannot light items who exist above their light source coordinates or outside of them
+- See [Last Know Good](./Last-Known-Good) for latest recommended configuration
+
 # 14342
 
 ## Summary
