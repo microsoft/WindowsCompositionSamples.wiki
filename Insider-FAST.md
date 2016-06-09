@@ -1,3 +1,27 @@
+#14361
+
+## Summary
+- No new feature additions or updates to Composition APIs
+- New known issue with ElementCompositionPreview.SetElementChildVisual (see below)
+- Identified issues with  current Insider build and Sample Gallery (see below)
+- See [Last Know Good](./Last-Known-Good) for latest recommended configuration
+
+## New Known Issues
+
+### AccessViolationException with ElementCompositionPreview
+There is a known compatibility issue between the latest insider flight 14361 and the most recent SDK 14332 that causes an exception to be thrown when using ElementCompositionPreview.SetElementChildVisual.
+
+![AccessViolationException](http://i.imgur.com/4kUPT8R.jpg?1 )
+
+This will be fixed with a new SDK drop, but until then, work around this issue by disabling the Live Visual Tree debugging:
+
+![Disable UI Debugging Tools](images/disable.png)
+
+### Sample Gallery Issues
+- Thumbnail Lighting sample not working (since SceneLighting is currently broken for release builds).
+- Connected Animation sample: pressing the back button when in “XAML Connected Animation” mode does nothing; pressing the back button when in “Custom Connected Animation” mode when in a details page causes Sample Gallery to crash
+- Video Playground sample: blur effect on the video does not work
+
 # 14352
 
 ## Summary
