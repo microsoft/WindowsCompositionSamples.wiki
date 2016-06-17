@@ -1,3 +1,9 @@
+# 14366
+
+## Summary
+
+Insider_Slow update 14366 contains the changes builds previously flighted on Insider_FAST (14352, 14361, 14366). Check out the section for build 14352 on the Insider_Fast page for behavior changes for Scene Lighting. To avoid hitting the AccessViolationException issue, make sure to run the latest SDK release (14366). See the [Last Known Good page](https://github.com/Microsoft/WindowsUIDevLabs/wiki/Last-Known-Good) for the most stable configuration.
+
 # 14342
 
 ## Summary
