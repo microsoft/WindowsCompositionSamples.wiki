@@ -1,3 +1,11 @@
+#14467
+
+## Summary
+- No new feature additions or updates to Composition APIs
+- [AccessViolationException issue](https://github.com/Microsoft/WindowsUIDevLabs/wiki/Insider-FAST#accessviolationexception-with-elementcompositionpreview) fixed with latest SDK Release (14366)
+- No new known issues
+- See [Last Know Good](./Last-Known-Good) for latest recommended configuration
+
 #14366
 
 ## Summary
