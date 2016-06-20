@@ -13,7 +13,9 @@ For the Interop visual obtained via ElementCompositionPreview.GetElementVisual(e
 
 The policy for XAML is:
 1. XAML will set these properties on the interop visual during "Tick" processing
+
 2. XAML will not read back the values set by app code directly on the interop visual
+
 3. XAML will only set the properties when new value is different than the last value set by XAML
     * The last-set value defaults are the same as the Visual default property values
     * The above means XAML will not set the visual property if the XAML property stays set to its default (eg the XAML layout offset, which maps to Visual.Offset, has a default of [0,0])
