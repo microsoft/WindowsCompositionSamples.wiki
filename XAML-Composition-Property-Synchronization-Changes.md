@@ -12,6 +12,7 @@ For the Interop visual obtained via ElementCompositionPreview.GetElementVisual(e
   - CompositeMode
 
 The policy for XAML is:
+
 1. XAML will set these properties on the interop visual during "Tick" processing
 
 2. XAML will not read back the values set by app code directly on the interop visual
