@@ -14,7 +14,7 @@ This configuration outlines our testing of Windows Insider Build and SDK Version
 
 | Windows Insider Build Version | Windows SDK Version | Notes |
 | ------- | ---- | ----- |
-| 14372   | 14366 | FAST RING |
+| 14376   | 14366 | FAST RING |
 
 If you encounter issues check if they are known issues per the release ring:
 - [FAST Release Notes](./Insider-FAST)
