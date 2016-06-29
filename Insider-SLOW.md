@@ -1,3 +1,9 @@
+# 14372
+
+## Summary
+
+Insider_Slow update 14372 is the same update that was recently flighted on Insider_Fast. There are no new updates or additions to the Composition APIs.
+
 # 14366
 
 ## Summary
