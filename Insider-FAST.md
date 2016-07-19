@@ -2,8 +2,12 @@
 
 ## Summary
 - No new feature additions or updates to Composition APIs
-- No new known issues
+- There are some identified issues on the Sample Gallery (see below). The apps will be fixed/updated in the near future.
 - See [Last Know Good](./Last-Known-Good) for latest recommended configuration
+
+## Sample Gallery Issues (from SDK 14383 and on)
+- Image Lighting Playground: exceptions for invalid effect input
+- Now Playing: exceptions for invalid effect input
 
 #14390
 
