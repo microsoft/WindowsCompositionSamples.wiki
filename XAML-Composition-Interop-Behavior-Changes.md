@@ -1,8 +1,22 @@
-# XAML/Composition Property Synchronization Changes
+#XAML-Composition Interop Behavior Changes
 
-Starting with build 14332, there is a behavior change in how properties set by both XAML and Windows.UI.Composition are synchronized.  This new behavior is controlled by a Quirk so it will only apply to apps which list "Max Tested Version" as higher than 10586 (November update).
+Starting with build 14332, there is a behavior change with visuals returned by `ElementCompositionPreview.GetElementVisual`. The visual returned by the API now is used by both XAML and the caller, and as such there are new behaviors surrounding how these properties get set. This page serves to explain the differences between build 10586 (the November Update) and 14322+ (the Anniversary Update). These changes only take place if you mark the "TargetVersion" in your manifest to a build that is 14332 or later. Apps that target build 10586 will still behave the way they do on older builds even if they are running on a machine with the Anniversary Update.
 
-For the Interop visual obtained via ElementCompositionPreview.GetElementVisual(element), XAML will now be setting the following property values:
+It is important to note that this behavior change is only for visuals returned by `ElementCompositionPreview.GetElementVisual` and **NOT** for visuals created by the developer.
+
+##Build 10586 (November Update)
+In build 10586 the visual returned by `ElementCompositionPreview.GetElementVisual` is solely controlled by the caller. Manipulations to a `UIElement` through its corresponding visual were purely additive to XAML's layout. This was done by returning a `Visual` that is the child (under the covers) of the root visual for a given `UIElement`. To illustrate this, bellow is a simplified sub-tree of a `UIElement`:
+
+![XAML tree in the November Update](images\novemberupdatexamltree.png)
+
+In this case XAML layout controls the root visual for its own layout and a developer would control a separate child visual.
+
+##Build 14332+ (Anniversary Update)
+In builds 14332 and later, the visual returned by `ElementCompositionPreview.GetElementVisual` is the same visual that is manipulated by XAML for layout purposes. This means that unlike the November Update, manipulations to a `UIElement` through its corresponding visual are absolute changes to XAML's layout. To illustrate this, bellow is a simplified sub-tree of a `UIElement` in the Anniversary Update:
+
+![XAML tree in the Anniversary Update](images\anniversaryupdatexamltree.png)
+
+Because both the caller and XAML are manipulating the same `Visual`, it is possible that XAML may override values set by the caller. The following are properties that may be set by XAML:
 
   - Offset
   - Size
@@ -11,7 +25,7 @@ For the Interop visual obtained via ElementCompositionPreview.GetElementVisual(e
   - Clip
   - CompositeMode
 
-The policy for XAML is:
+The policies for XAML updates to an interop visual are as follows:
 
 1. XAML will set these properties on the interop visual during "Tick" processing
 
