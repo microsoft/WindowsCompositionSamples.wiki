@@ -95,3 +95,5 @@ Known Issues: [http://aka.ms/winuilabs/ki](https://click.email.microsoftemail.co
 Feedback: [WindowsUI@microsoft.com](mailto:WindowsUI@microsoft.com)
 
 Documentation: [Windows.UI.Composition namespace](https://msdn.microsoft.com/library/windows/apps/windows.ui.composition)
+
+Click [here](https://profile.microsoft.com/RegSysProfileCenter/subscriptionwizard.aspx?wizid=d5fda112-d78b-45dc-87c3-e5b49084d8bc&lcid=1033) to register to receive newsletters from Windows UI
