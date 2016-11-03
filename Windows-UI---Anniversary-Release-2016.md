@@ -1,6 +1,4 @@
-# **Windows UI - Anniversary Release 2016**
-
-Welcome to the Windows Anniversary Release newsletter for Windows UI!  By now, you&#39;ve most likely updated your machines with the latest builds and started to check out some of the awesome SDK additions.  In this newsletter, we&#39;ll give an overview of some new capabilities that were added to the Windows UI platform this release.  Get ready to learn about some of the great new additions that will allow you to use the Universal Windows Platform to build more beautiful and engaging user experiences that bring your app to life!
+Welcome to the Windows Anniversary Release for Windows UI!  By now, you&#39;ve most likely updated your machines with the latest builds and started to check out some of the awesome SDK additions.  In this newsletter, we&#39;ll give an overview of some new capabilities that were added to the Windows UI platform this release.  Get ready to learn about some of the great new additions that will allow you to use the Universal Windows Platform to build more beautiful and engaging user experiences that bring your app to life!
 
 # Seamless Transitions
 
