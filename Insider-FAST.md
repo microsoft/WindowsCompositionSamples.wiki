@@ -1,3 +1,10 @@
+#14971
+
+## Summary
+API no longer available
+- Windows.UI.Composition.CompositionVisualSurface
+- CompositionShadow property on LayerVisual
+
 #14393
 
 ## Summary
