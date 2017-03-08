@@ -2,9 +2,9 @@ Welcome to Windows UI! Windows UI platform provides capabilities that enables yo
 
 We love to engage with our customers and have a conversation. Here are some of the ways to be in touch.
 
-[Signup for our Newsletters](https://aka.ms/newslettersignup) to receive regular communication from us.  
+First and foremost [signup for Windows UI Newsletters](https://aka.ms/newslettersignup) to receive regular communications.  
 
-Follow us on Twitter: [@WindowsUI] (http://twitter.com/windowsui) to get constant updates and interact with like minded developers and designers who love and care a lot about UI. 
+Follow us on Twitter: [@WindowsUI] (http://twitter.com/windowsui) to get frequent updates and interact with like minded developers and designers who love and care a lot about UI. 
 
 We speak Code, if you speak the same language then here is our [GitHub Sample Gallery] (http://aka.ms/winuilabs)
 
