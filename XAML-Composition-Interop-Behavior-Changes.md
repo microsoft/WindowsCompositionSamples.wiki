@@ -1,17 +1,17 @@
-#XAML-Composition Interop Behavior Changes
+# XAML-Composition Interop Behavior Changes
 
 Starting with build 14332, there is a behavior change with visuals returned by `ElementCompositionPreview.GetElementVisual`. The visual returned by the API now is used by both XAML and the caller, and as such there are new behaviors surrounding how these properties get set. This page serves to explain the differences between build 10586 (the November Update) and 14322+ (the Anniversary Update). These changes only take place if you mark the "TargetVersion" in your manifest to a build that is 14332 or later. Apps that target build 10586 will still behave the way they do on older builds even if they are running on a machine with the Anniversary Update.
 
 It is important to note that this behavior change is only for visuals returned by `ElementCompositionPreview.GetElementVisual` and **NOT** for visuals created by the developer.
 
-##Build 10586 (November Update)
+## Build 10586 (November Update)
 In build 10586 the visual returned by `ElementCompositionPreview.GetElementVisual` is solely controlled by the caller. Manipulations to a `UIElement` through its corresponding visual were purely additive to XAML's layout. This was done by returning a `Visual` that is the child (under the covers) of the root visual for a given `UIElement`. To illustrate this, bellow is a simplified sub-tree of a `UIElement`:
 
 ![XAML tree in the November Update](images/novemberupdatexamltree.png)
 
 In this case XAML layout controls the root visual for its own layout and a developer would control a separate child visual.
 
-##Build 14332+ (Anniversary Update)
+## Build 14332+ (Anniversary Update)
 In builds 14332 and later, the visual returned by `ElementCompositionPreview.GetElementVisual` is the same visual that is manipulated by XAML for layout purposes. This means that unlike the November Update, manipulations to a `UIElement` through its corresponding visual are absolute changes to XAML's layout. To illustrate this, bellow is a simplified sub-tree of a `UIElement` in the Anniversary Update:
 
 ![XAML tree in the Anniversary Update](images/anniversaryupdatexamltree.png)
