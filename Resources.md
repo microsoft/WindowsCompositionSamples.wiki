@@ -14,7 +14,7 @@ Reach out to us and provide Feedback or have a conversation with the team then m
 
 ### How to learn more about Windows UI
 
-We love Code, if you do too, then one of the best ways to get to know our work is through our [GitHub Sample Gallery(http://aka.ms/winuilabs)
+We love Code, if you do too, then one of the best ways to get to know our work is through our [GitHub Sample Gallery](http://aka.ms/winuilabs)
 
 You can also install the Sample Gallery as a [Windows Store App](https://aka.ms/winuiapp)
 
