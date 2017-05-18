@@ -1,6 +1,6 @@
 # Welcome to Windows UI
 
-The Windows UI platform provides capabilities that enables you to ship beautiful and engaging apps including support for Fluent Design System. 
+The Windows UI platform provides capabilities that enable you to ship beautiful and engaging apps including support for the Fluent Design System. 
 
 We love to engage with our customers and have a conversation. Here are some of the ways to be in touch.
 
