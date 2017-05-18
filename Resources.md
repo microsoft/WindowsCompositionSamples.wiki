@@ -22,7 +22,7 @@ You can find our MSDN Documentation here: [Windows.UI.Composition](https://msdn.
 
 ### Learn More about Windows UI and the Fluent Design System
 
-Check out all our [Build 2017 sessionson Channel 9](https://aka.ms/windowsuibuild2017vids) which showed how we power and enable the Fluent Design System.****
+Check out all our [Build 2017 sessionson Channel 9](https://aka.ms/windowsuibuild2017vids) which showed how we power and enable the Fluent Design System.
 
 Learn more about the [Fluent Design System](https://design.windows.com) where you will find guidelines, templates and tools. 
 
