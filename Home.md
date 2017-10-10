@@ -1,24 +1,6 @@
-Welcome to the Windows UI Dev Labs wiki! This space will be used to share information with Windows Insiders with our API sets and Sample Gallery. 
+Welcome to the Windows UI Dev Labs wiki page. Here you will find helpful resources and information in the side menu links on the right. If we are missing any information you feel would be helpful, please feel free to create an Issue in the repo with more details. 
 
-# Insider FAST
-If you are a Windows Insider targeting the FAST ring the following are some good resources to start out with:
-
-[Latest Release Notes](./Insider-FAST)
-
-Our attempt is to keep the HEAD of our respository compatiable with the FAST ring + SDK when applicable.
-
-[Latest Repo Snapshot](https://github.com/Microsoft/WindowsUIDevLabs)
-
-# Insider SLOW
-If you are a Windows Insider targeting the SLOW ring the following are some good resources to start out with:
-
-[Release Notes](./Insider-SLOW)
-
-[Repo Snapshot](https://github.com/Microsoft/WindowsUIDevLabs/releases/tag/SDK14295)
-
-# Last Known Good
-The following outlines the lastest combination of Windows Insider Build and SDK for running the Sample Gallery.
-
-[Last Known Good](./Last-Known-Good)
-
-
+To view information on the repo itself, building, or contributing, please navigate to the relevant README in the repo:
+* [Main README](https://github.com/Microsoft/WindowsUIDevLabs/blob/master/README.md)
+* [Building and Running Startup README](https://github.com/Microsoft/WindowsUIDevLabs/blob/master/STARTUP.md)
+* [Contribution Guide README](https://github.com/Microsoft/WindowsUIDevLabs/blob/master/CONTRIBUTING.md)
