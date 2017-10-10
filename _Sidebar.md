@@ -2,7 +2,7 @@
 * [Windows UI Newsletters](Windows-UI-Newsletters)
   * [Windows UI Newsletter Volume 1](Windows-UI-Newsletter---Volume-1)
   * [Windows UI Anniversary Release 2016](Windows-UI---Anniversary-Release-2016)
-* [Resources]()
+* [Resources](Resources)
 * FAQ
   * [Sample Gallery SDK Re-targeting](Sample-Gallery-SDK-Retargeting)
   * [XAML Comp Interop Behavior Changes](XAML-Composition-Interop-Behavior-Changes)
