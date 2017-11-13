@@ -29,11 +29,11 @@ To learn more about Windows UI, check out some of the following blogs, videos, a
     * Kenny Kerr’s [detailed introduction to graphics and animation using the Windows Composition APIs](https://msdn.microsoft.com/en-us/magazine/mt590968) in MSDN magazine
     * Mike Taulty has a [number of blog posts](https://mtaulty.com/category/composition/) experimenting with the Windows.UI.Composition APIs, with topics relating to effects and performance
     * Microsoft Windows UI team member Robert Mikhayelyan talks about UWP development and the basics of the Composition APIs in [his personal blog](http://blog.robmikh.com/)
-o	XAML Brewer Diederik Krols has many [in-depth posts on Effects and custom Windows UI controls](https://xamlbrewer.wordpress.com/category/composition-api/)
+    * XAML Brewer Diederik Krols has many [in-depth posts on Effects and custom Windows UI controls](https://xamlbrewer.wordpress.com/category/composition-api/)
 * Helpful Related Repos and Toolkits
     * [UWP Community Toolkit](https://github.com/Microsoft/UWPCommunityToolkit)
     * [Windows Template Studio](https://github.com/Microsoft/WindowsTemplateStudio)
-o	XamlUIBasics
+    * [XamlUIBasics](https://github.com/Microsoft/Windows-universal-samples/tree/master/Samples/XamlUIBasics)
 
 # Windows Insider
 
