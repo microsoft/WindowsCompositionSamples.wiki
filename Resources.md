@@ -22,7 +22,7 @@ To learn more about Windows UI, check out some of the following blogs, videos, a
 * Documentation	
     * [Windows.UI.Composition](https://msdn.microsoft.com/library/windows/apps/windows.ui.composition) on MSDN
     * [Overview Windows.UI.Composition](https://docs.microsoft.com/en-us/windows/uwp/composition/visual-layer) on the Windows Dev Center
-* [GitHub Sample Gallery](http://aka.ms/winuilabs) and published [Windows Store App](https://aka.ms/winuiapp)
+* [GitHub Sample Gallery](http://aka.ms/winuilabs) and published [Windows Store App](https://www.microsoft.com/store/productId/9N1H8CZHBPXB)
 * [Build 2016 Talks](https://channel9.msdn.com/Events/Build/2016?sort=status&direction=desc&c=anthony-young&c=chris-raubacher&c=dave-driver&c=james-clarke&c=kelly-renner&c=lindsay-kubasik&c=nick-waggoner&c=paul-gusmorino&c=Tim-Heuer&c=varun-shandilya&term=) and Build 2016 talks referenced in our newsletter
 * [Build 2017 Talks](https://channel9.msdn.com/Events/Build/2017?c%5B0%5D=Ashish-Shetty&c%5B1%5D=david-li&c%5B2%5D=james-clarke&c%5B3%5D=kelly-renner&c%5B4%5D=lindsay-kubasik&c%5B5%5D=nick-waggoner&c%5B6%5D=paul-gusmorino&c%5B7%5D=peter-felts)
 * Blogs from members of our community, including but not limited to:
