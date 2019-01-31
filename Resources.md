@@ -23,8 +23,11 @@ To learn more about Windows UI, check out some of the following blogs, videos, a
     * [Windows.UI.Composition](https://msdn.microsoft.com/library/windows/apps/windows.ui.composition) on MSDN
     * [Overview Windows.UI.Composition](https://docs.microsoft.com/en-us/windows/uwp/composition/visual-layer) on the Windows Dev Center
 * [GitHub Sample Gallery](http://aka.ms/winuilabs) and published [Windows Store App](https://www.microsoft.com/store/productId/9N1H8CZHBPXB)
+* [Build 2015 Talks](https://channel9.msdn.com/Events/Build/2015?sort=recent&c=james-clarke&c=nick-waggoner&term=)
 * [Build 2016 Talks](https://channel9.msdn.com/Events/Build/2016?sort=status&direction=desc&c=anthony-young&c=chris-raubacher&c=dave-driver&c=james-clarke&c=kelly-renner&c=lindsay-kubasik&c=nick-waggoner&c=paul-gusmorino&c=Tim-Heuer&c=varun-shandilya&term=) and Build 2016 talks referenced in our newsletter
 * [Build 2017 Talks](https://channel9.msdn.com/Events/Build/2017?c%5B0%5D=Ashish-Shetty&c%5B1%5D=david-li&c%5B2%5D=james-clarke&c%5B3%5D=kelly-renner&c%5B4%5D=lindsay-kubasik&c%5B5%5D=nick-waggoner&c%5B6%5D=paul-gusmorino&c%5B7%5D=peter-felts)
+* [Build 2018 Talks](https://channel9.msdn.com/Events/Build/2018?sort=recent&c=chigusa-sansen&c=danielle-neuberger&c=paul-gusmorino&c=sohum-chatterjee&term=)
+* Other standalone videos on [2015 Visual Layer](https://channel9.msdn.com/Events/Windows/Developers-Guide-to-Windows-10-Version-1511/Creating-fluid-and-beautiful-UI-using-the-new-Visual-Layer), [2017 Enhancing UX](https://channel9.msdn.com/events/Visual-Studio/Visual-Studio-2017-Launch/APP-105?term=david%20li&lang-en=true), [Intro to Composition](https://www.youtube.com/watch?v=FF1NgyctF1c), and [InteractionTracker LiveStrean](https://www.youtube.com/watch?v=9ceItCu4jzA)
 * Blogs from members of our community, including but not limited to:
     * Kenny Kerr’s [detailed introduction to graphics and animation using the Windows Composition APIs](https://msdn.microsoft.com/en-us/magazine/mt590968) in MSDN magazine
     * Mike Taulty has a [number of blog posts](https://mtaulty.com/category/composition/) experimenting with the Windows.UI.Composition APIs, with topics relating to effects and performance
