@@ -30,7 +30,7 @@ To learn more about Windows UI, check out some of the following blogs, videos, a
 * [Composition GitHub Sample Gallery](http://aka.ms/winuilabs) and published [Windows Store App](https://www.microsoft.com/store/productId/9N1H8CZHBPXB)
 * Videos
     * [Build 2018 Talks](https://channel9.msdn.com/Events/Build/2018?sort=recent&c=chigusa-sansen&c=danielle-neuberger&c=paul-gusmorino&c=sohum-chatterjee&term=)
-    * Other standalone videos on [2015 Visual Layer](https://channel9.msdn.com/Events/Windows/Developers-Guide-to-Windows-10-Version-1511/Creating-fluid-and-beautiful-UI-using-the-new-Visual-Layer), [2017 Enhancing UX](https://channel9.msdn.com/events/Visual-Studio/Visual-Studio-2017-Launch/APP-105?term=david%20li&lang-en=true), [Intro to Composition](https://www.youtube.com/watch?v=FF1NgyctF1c), and [InteractionTracker LiveStrean](https://www.youtube.com/watch?v=9ceItCu4jzA)
+    * Other standalone videos on [Intro to Composition](https://www.youtube.com/watch?v=FF1NgyctF1c) and [InteractionTracker LiveStrean](https://www.youtube.com/watch?v=9ceItCu4jzA)
 * Blogs from members of our community, including but not limited to:
     * Kenny Kerr’s [detailed introduction to graphics and animation using the Windows Composition APIs](https://msdn.microsoft.com/en-us/magazine/mt590968) in MSDN magazine
     * Mike Taulty has a [number of blog posts](https://mtaulty.com/category/composition/) experimenting with the Windows.UI.Composition APIs, with topics relating to effects and performance
