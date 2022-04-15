@@ -2,7 +2,7 @@ Here you will find additional helpful resources to assist you in developing beau
 
 # Fluent Design System
 
-The [Fluent Design System](https://fluent.microsoft.com/) represents Microsoft's vision for bold, scalable, universal app design design. Below are some resources for Fluent encompassing everything from design to usage. 
+The [Fluent Design System](https://fluent.microsoft.com/) represents Microsoft's vision for bold, scalable, universal app design. Below are some resources for Fluent encompassing everything from design to usage. 
 * Overview of Fluent Design - [https://fluent.microsoft.com/](https://fluent.microsoft.com/) 
 * Design and UI - [https://developer.microsoft.com/en-us/windows/apps/design](https://developer.microsoft.com/en-us/windows/apps/design)
 * UWP Style Guide - [https://docs.microsoft.com/en-us/windows/uwp/style/index](https://docs.microsoft.com/en-us/windows/uwp/style/index)
